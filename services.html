@@ -1,0 +1,115 @@
+{% extends "index.html" %}
+<section class="simple-services">
+    <div class="simple-container">
+        <h2>Our <span>Services</span></h2>
+        <p>Expert networking solutions at your fingertips</p>
+        
+        <div class="simple-grid">
+            <div class="simple-card">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>Equipment Sales</h3>
+                <p>Routers, switches, cables & more</p>
+                <a href="#">Shop →</a>
+            </div>
+            
+            <div class="simple-card">
+                <i class="fas fa-plug"></i>
+                <h3>Router Installation</h3>
+                <p>Professional setup & configuration</p>
+                <a href="#">Book →</a>
+            </div>
+            
+            <div class="simple-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Network Optimization</h3>
+                <p>Speed & performance boost</p>
+                <a href="#">Learn More →</a>
+            </div>
+            
+            <div class="simple-card">
+                <i class="fas fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>Technical assistance anytime</p>
+                <a href="#">Contact →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .simple-services {
+        padding: 4rem 2rem;
+        background: rgba(10, 20, 35, 0.5);
+        margin-top: 3rem;
+    }
+    
+    .simple-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+    }
+    
+    .simple-container h2 {
+        font-size: 2.2rem;
+        color: white;
+        margin-bottom: 0.5rem;
+    }
+    
+    .simple-container h2 span {
+        background: linear-gradient(135deg, #00f2fe, #4facfe);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    
+    .simple-container > p {
+        color: #b0c4ff;
+        margin-bottom: 3rem;
+    }
+    
+    .simple-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+    }
+    
+    .simple-card {
+        background: rgba(15, 25, 45, 0.7);
+        padding: 2rem;
+        border-radius: 1rem;
+        transition: transform 0.3s;
+    }
+    
+    .simple-card:hover {
+        transform: translateY(-5px);
+    }
+    
+    .simple-card i {
+        font-size: 2.5rem;
+        color: #00f2fe;
+        margin-bottom: 1rem;
+    }
+    
+    .simple-card h3 {
+        color: white;
+        margin-bottom: 0.5rem;
+    }
+    
+    .simple-card p {
+        color: #b0c4ff;
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+    
+    .simple-card a {
+        color: #00f2fe;
+        text-decoration: none;
+        font-weight: 600;
+    }
+    
+    @media (max-width: 768px) {
+        .simple-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

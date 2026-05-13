@@ -1,0 +1,42 @@
+/* Service Items */
+.service-item {
+  background: #111;             /* dark card background */
+  border-radius: 1rem;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: 0.2s;
+  font-family: 'Algerian', sans-serif;
+  color: #fef9c3;               /* text visible on dark background */
+}
+
+.service-item:hover {
+  background: #16a34a;           /* green hover */
+  color: #111;                   /* make text readable on green */
+}
+
+/* Service Icons */
+.service-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg,#22c55e,#16a34a);
+  color: #fef9c3;
+}
+
+/* Floating Tag */
+.floating-tag {
+  background: #a7f3d0;           /* pale green background */
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  font-family: 'Algerian', sans-serif;
+  color: #065f46;                 /* readable dark green text */
+}
